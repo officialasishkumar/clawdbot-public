@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "job-auto-apply": {
+      "version": "1.0.0",
+      "installedAt": 1775572070496
+    },
+    "cold-email-prospecting-agent": {
+      "version": "1.0.4",
+      "installedAt": 1775600401047
+    },
+    "email-finder": {
+      "version": "1.0.1",
+      "installedAt": 1775600405661
+    }
+  }
+}

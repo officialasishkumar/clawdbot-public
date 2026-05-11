@@ -1,0 +1,7 @@
+{
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "<TELEGRAM_CHAT_ID>"
+  }
+}
